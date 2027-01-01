@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="880" viewBox="0 0 1000 880" role="img" aria-labelledby="title description">
+  <title id="title">Roshni Kasliwal — Senior AI FDE</title>
+  <desc id="description">An animated command-line profile for Roshni Kasliwal, a Senior AI Forward-Deployed Engineer with more than nine years of experience building enterprise AI, cloud, and distributed systems.</desc>
+
+  <defs>
+    <pattern id="terminal-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.75" fill="#2d2c29"/>
+    </pattern>
+    <clipPath id="terminal-window">
+      <rect x="12" y="12" width="976" height="856" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      text-rendering: geometricPrecision;
+    }
+
+    .chrome-label { fill: #8f8d86; font-size: 13px; }
+    .prompt { fill: #d97757; font-size: 17px; font-weight: 700; }
+    .command { fill: #e9e7e1; font-size: 16px; font-weight: 600; }
+    .name { fill: #f2f0e9; font-size: 29px; font-weight: 700; letter-spacing: 0.4px; }
+    .role { fill: #d9a36f; font-size: 18px; font-weight: 600; }
+    .meta { fill: #9e9c94; font-size: 14px; }
+    .body { fill: #d0cec7; font-size: 15.5px; }
+    .path { fill: #d9a36f; font-weight: 700; }
+    .muted { fill: #77756f; }
+    .pill { fill: #242320; stroke: #49463f; stroke-width: 1; }
+    .pill-text { fill: #c9c6bd; font-size: 13px; font-weight: 600; }
+
+    .reveal {
+      animation: reveal 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .d01 { animation-delay: 120ms; }
+    .d02 { animation-delay: 480ms; }
+    .d03 { animation-delay: 650ms; }
+    .d04 { animation-delay: 820ms; }
+    .d05 { animation-delay: 1120ms; }
+    .d06 { animation-delay: 1380ms; }
+    .d07 { animation-delay: 1540ms; }
+    .d08 { animation-delay: 1840ms; }
+    .d09 { animation-delay: 2100ms; }
+    .d10 { animation-delay: 2250ms; }
+    .d11 { animation-delay: 2400ms; }
+    .d12 { animation-delay: 2550ms; }
+    .d13 { animation-delay: 2700ms; }
+    .d14 { animation-delay: 2850ms; }
+    .d15 { animation-delay: 3180ms; }
+    .d16 { animation-delay: 3440ms; }
+    .d17 { animation-delay: 3600ms; }
+    .d18 { animation-delay: 3870ms; }
+    .d19 { animation-delay: 4200ms; }
+    .d20 { animation-delay: 4470ms; }
+
+    .status-dot { animation: pulse 2.2s ease-in-out infinite; }
+    .cursor { animation: blink 1.05s steps(1, end) infinite; }
+
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      49%, 100% { opacity: 0; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; animation: none; }
+      .status-dot, .cursor { animation: none; }
+    }
+  </style>
+
+  <rect width="1000" height="880" fill="#141412"/>
+  <rect width="1000" height="880" fill="url(#terminal-grid)" opacity="0.55"/>
+
+  <g clip-path="url(#terminal-window)">
+    <rect x="12" y="12" width="976" height="856" rx="18" fill="#1b1b19"/>
+    <rect x="12" y="12" width="976" height="60" fill="#20201e"/>
+    <rect x="12" y="12" width="976" height="856" fill="url(#terminal-grid)" opacity="0.34"/>
+
+    <circle cx="39" cy="42" r="5" fill="#d97757"/>
+    <circle cx="59" cy="42" r="5" fill="#d9a36f" opacity="0.8"/>
+    <circle cx="79" cy="42" r="5" fill="#718b70" opacity="0.9"/>
+
+    <text x="500" y="47" text-anchor="middle" class="chrome-label">roshni@ai-fde: ~/profile</text>
+    <circle cx="887" cy="42" r="4" fill="#7fa37c" class="status-dot"/>
+    <text x="900" y="47" class="chrome-label">active</text>
+    <line x1="12" y1="72" x2="988" y2="72" stroke="#34332f"/>
+
+    <g class="reveal d01">
+      <text x="48" y="112" class="prompt">&gt;</text>
+      <text x="72" y="112" class="command">whoami</text>
+    </g>
+    <text x="72" y="154" class="name reveal d02">ROSHNI KASLIWAL</text>
+    <text x="72" y="184" class="role reveal d03">Senior AI Forward-Deployed Engineer</text>
+    <text x="72" y="211" class="meta reveal d04">
+      <tspan fill="#d9a36f">9+ years</tspan>
+      <tspan>  ·  enterprise AI  ·  cloud  ·  distributed systems</tspan>
+    </text>
+
+    <line x1="48" y1="232" x2="952" y2="232" stroke="#34332f"/>
+
+    <g class="reveal d05">
+      <text x="48" y="270" class="prompt">&gt;</text>
+      <text x="72" y="270" class="command">cat mission.txt</text>
+    </g>
+    <text x="72" y="306" class="body reveal d06">I turn complex enterprise problems into secure, observable,</text>
+    <text x="72" y="332" class="body reveal d07">production-grade AI products, from prototype to deployment.</text>
+
+    <line x1="48" y1="352" x2="952" y2="352" stroke="#34332f"/>
+
+    <g class="reveal d08">
+      <text x="48" y="390" class="prompt">&gt;</text>
+      <text x="72" y="390" class="command">ls expertise/</text>
+    </g>
+
+    <text x="72" y="427" class="body reveal d09">
+      <tspan class="path">agents/</tspan><tspan xml:space="preserve">       LangGraph · CrewAI · LangChain · MCP · multi-agent orchestration</tspan>
+    </text>
+    <text x="72" y="457" class="body reveal d10">
+      <tspan class="path">retrieval/</tspan><tspan xml:space="preserve">    RAG · semantic search · vector databases · embeddings</tspan>
+    </text>
+    <text x="72" y="487" class="body reveal d11">
+      <tspan class="path">systems/</tspan><tspan xml:space="preserve">      tool calling · human-in-the-loop · memory · state · workflows</tspan>
+    </text>
+    <text x="72" y="517" class="body reveal d12">
+      <tspan class="path">production/</tspan><tspan xml:space="preserve">   evaluation · guardrails · observability · governance</tspan>
+    </text>
+    <text x="72" y="547" class="body reveal d13">
+      <tspan class="path">platform/</tspan><tspan xml:space="preserve">     cloud + on-prem LLMs · Docker · Kubernetes · distributed systems</tspan>
+    </text>
+    <text x="72" y="577" class="body reveal d14">
+      <tspan class="path">delivery/</tspan><tspan xml:space="preserve">     rapid prototyping · leadership · mentoring · product partnership</tspan>
+    </text>
+
+    <line x1="48" y1="600" x2="952" y2="600" stroke="#34332f"/>
+
+    <g class="reveal d15">
+      <text x="48" y="638" class="prompt">&gt;</text>
+      <text x="72" y="638" class="command">cat engineering-approach.md</text>
+    </g>
+    <text x="72" y="675" class="body reveal d16">AI-native engineering · Spec-Driven Development · AI-assisted SDLC</text>
+    <text x="72" y="704" class="body reveal d17">requirements -&gt; design -&gt; implementation -&gt; testing -&gt; review -&gt; deployment</text>
+
+    <g class="reveal d18">
+      <rect x="72" y="725" width="102" height="32" rx="7" class="pill"/>
+      <text x="123" y="746" text-anchor="middle" class="pill-text">Windsurf</text>
+
+      <rect x="186" y="725" width="76" height="32" rx="7" class="pill"/>
+      <text x="224" y="746" text-anchor="middle" class="pill-text">Devin</text>
+
+      <rect x="274" y="725" width="132" height="32" rx="7" class="pill"/>
+      <text x="340" y="746" text-anchor="middle" class="pill-text">Claude Code</text>
+
+      <rect x="418" y="725" width="72" height="32" rx="7" class="pill"/>
+      <text x="454" y="746" text-anchor="middle" class="pill-text">Kiro</text>
+    </g>
+
+    <line x1="48" y1="779" x2="952" y2="779" stroke="#34332f"/>
+
+    <g class="reveal d19">
+      <text x="48" y="815" class="prompt">&gt;</text>
+      <text x="72" y="815" class="command">./next --mode build</text>
+    </g>
+    <text x="72" y="847" class="body reveal d20">Exploring agentic AI, LLM orchestration &amp; autonomous software engineering <tspan fill="#d97757" class="cursor">|</tspan></text>
+  </g>
+
+  <rect x="12.5" y="12.5" width="975" height="855" rx="17.5" fill="none" stroke="#403e38"/>
+</svg>
